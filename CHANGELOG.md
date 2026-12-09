@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+### Security
+
+- Raised the minimum Symfony versions so that projects installing the toolkit can no longer
+  resolve components affected by the Symfony security advisories of 2026-11-04 and 2026-11-25
+  (among them CVE-2026-135801: `/index.phpadmin` was routed as `/admin`, bypassing path rules
+  enforced in front of PHP by nginx, Apache or a WAF):
+  `symfony/http-foundation`, `symfony/validator`, `symfony/config`, `symfony/filesystem` now
+  require `^8.1.11`; `symfony/http-kernel`, `symfony/framework-bundle`, `symfony/security-core`,
+  `symfony/security-http`, `symfony/serializer`, `symfony/doctrine-bridge` now require
+  `^8.1.12`. `symfony/routing`, pulled in transitively, is declared in `conflict` below
+  `8.1.12`. Symfony 8.0 is end of
+  maintenance and received no fix: these packages can no longer be installed in 8.0, a
+  project still on Symfony 8.0 must move to 8.1. No code change; a project still on an older patch release must run
+  `composer update "symfony/*"` to install the toolkit release.
+
 ### Changed
 
 - `PathKernelExceptionListener` now logs the exception the way Symfony's `ErrorListener` would
