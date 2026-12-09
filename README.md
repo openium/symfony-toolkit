@@ -14,15 +14,22 @@ $ composer require openium/symfony-toolkit
 
 ### Version compatibility
 
-| Bundle version | Symfony | PHP    | Migration guide |
-|----------------|---------|--------|------------------|
-| v7 (current)   | ^8.1    | ^8.4   | [migrate-v6-to-v7.md](migrate-v6-to-v7.md) |
-| v6             | ^8.1    | ^8.4   | [migrate-v5-to-v6.md](migrate-v5-to-v6.md) |
-| v5             | ^8.0    | ^8.4   | - |
-| v4             | ^7.0    | ^8.2   | - |
-| v3             | ^6.0    | ^8.1   | [migrate-v2-to-v3.md](migrate-v2-to-v3.md) |
-| v2             | ^6.0    | ^8.0   | - |
-| v1             | ^4.3 \|\| ^5.0 | ^7.1 | - |
+| Bundle version | Symfony | PHP    | Status | Migration guide |
+|----------------|---------|--------|--------|------------------|
+| v7 (current)   | ^8.1    | ^8.4   | Maintained | [migrate-v6-to-v7.md](migrate-v6-to-v7.md) |
+| v6             | ^8.1    | ^8.4   | Maintained | [migrate-v5-to-v6.md](migrate-v5-to-v6.md) |
+| v5             | ^8.0    | ^8.4   | **Deprecated** | - |
+| v4             | ^7.4 (4.4+), ^7.0 before | ^8.2   | Maintained (4.5.x) | - |
+| v3             | ^6.0    | ^8.1   | **Deprecated** | [migrate-v2-to-v3.md](migrate-v2-to-v3.md) |
+| v2             | ^6.0    | ^8.0   | **Deprecated** | - |
+| v1             | ^4.3 \|\| ^5.0 | ^7.1 | **Deprecated** | - |
+
+A bundle version is deprecated when it supports a Symfony version below 8.1 (Symfony 7.4 LTS
+excepted, hence v4 stays maintained) or a PHP version below 8.2. Deprecated versions receive no
+more fixes, security fixes included: for instance v5, on Symfony 8.0 (end of maintenance), will
+not get the fixes for the Symfony advisories of November 2026 (CVE-2026-135801 and others).
+Upgrade to a maintained version: v6 or v7 (Symfony 8.1+), or the latest 4.5.x for a project
+on Symfony 7.4.
 
 v3/v4/v5 have no dedicated migration guide: each only bumped the minimum Symfony/PHP version
 (enforced by Composer itself) with cosmetic code changes, no consumer-facing API change.
