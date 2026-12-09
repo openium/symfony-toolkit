@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Deprecated
+
+- The whole v5 line is deprecated: it supports Symfony 8.0, which is end of maintenance and gets
+  no fix for the Symfony advisories of November 2026 (CVE-2026-135801 and others). No more v5
+  release is planned, security fixes included; upgrade to v6 or v7 (Symfony 8.1+).
+
 ### Changed
 
 - `PathKernelExceptionListener` now logs the exception the way Symfony's `ErrorListener` would

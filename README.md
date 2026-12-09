@@ -3,6 +3,12 @@ Symfony toolkit
 
 This symfony bundle provides abstractions for many common cases.
 
+> **Deprecated.** The v5 line (Symfony ^8.0) is no longer maintained and receives no more
+> fixes, security fixes included. Symfony 8.0 is end of maintenance and the Symfony advisories
+> of November 2026 (CVE-2026-135801 and others) have no fix for it, so this line will not get
+> them either. Upgrade to v6 or v7 (Symfony 8.1+), see the version table in the `master`
+> README.
+
 Installation
 ------------
 
