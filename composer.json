@@ -70,7 +70,8 @@
         "rector/rector": "^1.2",
         "symfony/cache": "^7.4",
         "symfony/error-handler": "^7.4",
-        "symfony/phpunit-bridge": "^7.4"
+        "symfony/phpunit-bridge": "^7.4",
+        "symfony/var-exporter": "^7.4"
     },
     "extra": {
         "symfony": {
